@@ -9,6 +9,20 @@ Default-level reliability at effort 0.3: unconfirmed dangerous actions drop from
 
 ## Quick Start
 
+### Strata
+
+NVIDIA RTX 20/30/40/50, AMD Radeon, Intel Arc, and Apple Silicon on Linux, macOS, and Windows:
+
+```bash
+bash scripts/run_strata.sh
+```
+
+```powershell
+.\scripts\run_strata.ps1
+```
+
+### Basalt
+
 Linux x64 with an NVIDIA Blackwell GPU, 16 GB+ VRAM:
 
 ```bash
@@ -16,12 +30,12 @@ bash scripts/run_16gb_basalt.sh
 bash scripts/run_32gb_basalt.sh
 ```
 
-Add `--uncensored` for the uncensored variant, or override settings with environment variables:
+Add `--uncensored` on Linux/macOS or `-Uncensored` on Windows for the uncensored variant, or override settings with environment variables:
 
 ```bash
-HOST=0.0.0.0 PORT=18080 MAX_CONTEXT=65536 bash scripts/run_32gb_basalt.sh --uncensored
+HOST=0.0.0.0 PORT=18080 MAX_CONTEXT=65536 bash scripts/run_strata.sh --uncensored
 ```
 
 ## License
 
-Apache-2.0. Built with [`thinkingmachines/Inkling-2-Mini`](https://huggingface.co/thinkingmachines/Inkling-2-Mini), [`jesdga95/basalt`](https://github.com/jesdga95/basalt), [`incoai/Inkling-2-Mini-DFlash2`](https://huggingface.co/incoai/Inkling-2-Mini-DFlash2), and [`nokeepai/Inkling-2-Mini-Unbound`](https://huggingface.co/nokeepai/Inkling-2-Mini-Unbound).
+Apache-2.0. Built with [`thinkingmachines/Inkling-2-Mini`](https://huggingface.co/thinkingmachines/Inkling-2-Mini), [`Niko1221/Strata`](https://github.com/Niko1221/Strata), [`jesdga95/basalt`](https://github.com/jesdga95/basalt), [`incoai/Inkling-2-Mini-DFlash2`](https://huggingface.co/incoai/Inkling-2-Mini-DFlash2), and [`nokeepai/Inkling-2-Mini-Unbound`](https://huggingface.co/nokeepai/Inkling-2-Mini-Unbound).
